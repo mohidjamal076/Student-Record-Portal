@@ -5,7 +5,8 @@ An interactive full-stack web portal built with **FastAPI** and **Streamlit** to
 ---
 
 ## 🎥 Demo Video
-- **Screen-Recorded Demo:** [Watch Full Working Demonstration](https://your-demo-video-link-here) *(or view `demo.mp4` directly in this repository)*
+- **Screen-Recorded Demo:** [Watch Full Working Demonstration (`Task_2_Demonstration.mp4`)](./Task_2_Demonstration.mp4)
+
 
 ---
 
@@ -70,8 +71,7 @@ Open **two separate terminals** inside the root `StudentRecordPortal/` directory
 python -m uvicorn backend.api:app --reload
 ```
 - **API Base URL:** `http://127.0.0.1:8000`
-- **Swagger UI Documentation:** `http://127.0.0`
-- **ReDoc Documentation:** `http://127.0.0`
+- **Swagger UI Documentation:** `http://localhost:8000/docs#/`
 
 ### Terminal 2 — Start the Streamlit Frontend
 ```bash
@@ -97,8 +97,8 @@ python -m streamlit run frontend/app.py
 ### Sample Request Body (`POST /students`)
 ```json
 {
-  "roll_no": "CS-201",
-  "name": "Hamza Tariq",
+  "roll_no": "221372",
+  "name": "Muhammad Moin",
   "age": 21,
   "department": "CS",
   "marks": 89.5
