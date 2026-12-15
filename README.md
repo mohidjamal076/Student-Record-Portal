@@ -1,16 +1,16 @@
-# 🎓 Student Record Management Web Portal
+#  Student Record Management Web Portal
 
 An interactive full-stack web portal built with **FastAPI** and **Streamlit** to manage student academic records. This project wraps the Object-Oriented Python backend (`Student` and `StudentManager`) into a RESTful API and connects it to a decoupled Streamlit frontend.
 
 ---
 
-## 🎥 Demo Video
+##  Demo Video
 - **Screen-Recorded Demo:** [Watch Full Working Demonstration (`Task_2_Demonstration.mp4`)](./Task_2_Demonstration.mp4)
 
 
 ---
 
-## ✨ Features
+##  Features
 - **Decoupled Backend & Frontend:** All business logic and file handling stay inside the FastAPI backend; Streamlit communicates exclusively via REST API calls (`GET`, `POST`, `PUT`, `DELETE`).
 - **Student CRUD Operations:** Add, view, search (by Roll Number), update, and delete student records.
 - **Sorting & Rankings:** Sort records by marks or name, filter by department, view department-wise bar charts, and highlight the Top 3 highest-scoring students.
@@ -21,14 +21,14 @@ An interactive full-stack web portal built with **FastAPI** and **Streamlit** to
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 - **Backend:** Python 3.10+, FastAPI, Uvicorn, Pydantic
-- **Frontend:** Streamlit, Requests, Pandas
+- **Frontend:** Streamlit, Pandas
 - **Data Storage:** JSON (`data/students.json`) & Plain Text (`data/report.txt`)
 
 ---
 
-## 📂 Folder Structure
+##  Folder Structure
 ```text
 StudentRecordPortal/
 ├── backend/
@@ -47,7 +47,7 @@ StudentRecordPortal/
 
 ---
 
-## ⚙️ Setup & Installation
+##  Setup & Installation
 
 ### 1. Clone the Repository
 ```bash
@@ -62,7 +62,7 @@ python -m pip install -r requirements.txt
 
 ---
 
-## ▶️ How to Run the Project
+##  How to Run the Project
 
 Open **two separate terminals** inside the root `StudentRecordPortal/` directory:
 
@@ -81,7 +81,7 @@ python -m streamlit run frontend/app.py
 
 ---
 
-## 📡 API Endpoint Documentation
+##  API Endpoint Documentation
 
 | Method | Endpoint | Description | Parameters / Request Body |
 | :--- | :--- | :--- | :--- |
