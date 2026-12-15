@@ -51,7 +51,7 @@ StudentRecordPortal/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com<your-username>/StudentRecordPortal.git
+git clone https://github.com/mohidjamal076/Student-Record-Portal
 cd StudentRecordPortal
 ```
 
