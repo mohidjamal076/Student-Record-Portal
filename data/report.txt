@@ -1,0 +1,15 @@
+==========================================
+      STUDENT RECORD SUMMARY REPORT       
+==========================================
+Generated On   : 2026-12-15 09:18:00
+Total Students : 6
+
+--- Students by Department ---
+  - AI: 2
+  - CS: 1
+  - Electrical: 1
+  - string: 2
+
+--- Top Scorer ---
+  Ali Khawaja (Roll No: 221333) - CS | Marks: 80.00
+==========================================

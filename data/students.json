@@ -1,0 +1,44 @@
+[
+    {
+        "roll_no": "221321",
+        "name": "Hassaan Masood",
+        "age": 23,
+        "department": "Electrical",
+        "marks": 67.0
+    },
+    {
+        "roll_no": "221369",
+        "name": "Amir Hassan",
+        "age": 20,
+        "department": "AI",
+        "marks": 23.0
+    },
+    {
+        "roll_no": "221333",
+        "name": "Ali Khawaja",
+        "age": 23,
+        "department": "CS",
+        "marks": 80.0
+    },
+    {
+        "roll_no": "221363",
+        "name": "MJJ",
+        "age": 23,
+        "department": "string",
+        "marks": 44.0
+    },
+    {
+        "roll_no": "HHH",
+        "name": "ZZZ",
+        "age": 20,
+        "department": "string",
+        "marks": 20.0
+    },
+    {
+        "roll_no": "QWE",
+        "name": "POI",
+        "age": 17,
+        "department": "AI",
+        "marks": 66.0
+    }
+]
